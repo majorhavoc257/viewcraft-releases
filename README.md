@@ -29,14 +29,15 @@ Installed copies check this page for new versions, download them in the backgrou
 
 **From anywhere**
 
-Run the ViewCraft server (two small Docker containers) at home, then give each PC its address once. Step by step:
+Run the ViewCraft server (one small Docker container, with an Unraid template in [`unraid/`](unraid/)) at home, then
+give each PC its address once. Step by step:
 
 1. [Server setup on Unraid](docs/Server-setup-on-Unraid.md)
 2. [Access from outside your home](docs/Access-from-outside-your-home.md)
 3. [Connecting your PCs](docs/Connecting-your-PCs.md)
 4. [Troubleshooting](docs/Troubleshooting.md)
 
-The server files are in [`server/`](server/). The server never sees your screen: it only introduces the two PCs and
+For other Docker hosts there's a compose file in [`server/`](server/). The server never sees your screen: it only introduces the two PCs and
 relays encrypted traffic when they can't reach each other directly.
 
 **VNC**
